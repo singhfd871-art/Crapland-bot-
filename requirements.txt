@@ -4,3 +4,4 @@ requests
 httpx
 protobuf
 aiohttp
+google-play-scraper
